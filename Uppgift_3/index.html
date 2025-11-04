@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exempel på länkar</title>
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f6f6f6;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #333;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    ul.links {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul.links li {
+      margin-bottom: 0.5rem;
+    }
+
+    ul.links a {
+      display: inline-block;
+      background: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      color: rebeccapurple;
+      border: 1px solid #ccc;
+    }
+
+    ul.links a:hover {
+      background: #0077ff;
+      color: white;
+    }
+
+    section {
+      margin-top: 2rem;
+      background: white;
+      padding: 1rem;
+      border-radius: 5px;
+      border: 1px solid #ddd;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Min Webbplats</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Hem</a></li>
+        <li><a href="about.html">Om oss</a></li>
+        <li><a href="services.html">Tjänster</a></li>
+        <li><a href="contact.html">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Exempel på olika länkar</h1>
+    <ul class="links">
+      <li><a href="https://www.youtube.com/@donthugmeimscared" target="_blank">YouTube - Don't Hug Me I'm Scared</a></li>
+      <li><a href="https://www.youtube.com/results?search_query=happy+tree+friends" target="_blank">YouTube - Happy Tree Friends</a></li>
+      <li><a href="uppgift3/uppgift_2.html" target="_blank">Relativ Länk Till Uppgift_2</a></li>
+      <li><a href="#sektion">Hoppa till sektionen</a></li>
+      <li><a href="mailto:waltergustaf.fylkner@elev.ga.dbgy.se">Skicka e-post</a></li>
+    </ul>
+
+    <section id="sektion">
+      <h2>Sektion på sidan</h2>
+      <p>Detta är en sektion som du kan länka till med ett bokmärke.</p>
+      <p>Klicka på e-postlänken ovan för att skicka ett meddelande.</p>
+    </section>
+
+  </main>
+
+</body>
+
+</html>

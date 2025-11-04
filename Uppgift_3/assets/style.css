@@ -1,0 +1,90 @@
+/* Allmän styling  */
+body {
+    background: linear-gradient(135deg, #f6f6f6, #eaeaea);
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Wrapper för innehåll  */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Standardknapp-länkar  */
+a.btn-link:link,
+a.btn-link:visited {
+    background: linear-gradient(135deg, #6a5acd, #836fff);
+    color: #fff;
+    padding: 14px 28px;
+    text-align: center;
+    display: inline-block;
+    border-radius: 0.75rem;
+    margin-top: 1.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+a.btn-link:hover {
+    background: linear-gradient(135deg, #7b68ee, #9a8bff);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+a.btn-link:active {
+    background: linear-gradient(135deg, #5a4bb7, #7262d6);
+    transform: translateY(0);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+a.btn-link:focus {
+    outline: 2px solid orange;
+    outline-offset: 3px;
+}
+
+
+
+nav {
+    background: #2c2c54;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.nav-link:link,
+.nav-link:visited {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 250ms ease-in-out, text-decoration 250ms ease-in-out;
+    padding: 0.25rem 0;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover {
+    color: #ffd369;
+    border-bottom: 2px solid #ffd369;
+}
+
+.nav-link:active {
+    color: #ff9f1c;
+}
+
+.nav-link:focus {
+    outline: 2px solid #ffd369;
+    outline-offset: 3px;
+}

@@ -1,0 +1,38 @@
+/* Styling för alla bilder */
+img {
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+/* Specifika klasser */
+.logo-img {
+  width: 150px;
+  aspect-ratio: auto;
+  object-fit: contain;
+  filter: none;
+}
+
+.inline-img {
+  width: 200px;
+  border-radius: 20px;
+  filter: grayscale(30%);
+}
+
+.default-img {
+  max-width: 300px;
+  border-radius: 5px;
+}
+
+/* Styling för iframe */
+iframe {
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  margin-top: 20px;
+}
