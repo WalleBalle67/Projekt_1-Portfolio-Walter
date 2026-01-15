@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="En enkel genomgång av Flexbox och CSS Grid med exempel och övningar för nybörjare.">
+
+    <title>Flex & Grid</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="site-nav">
+            
+            <div class="flex-layout">
+                <img class="logo" src="img/froggy.webp" alt="logo">
+                <p class="main-title">Flexbox</p>
+            </div>
+
+            <ul class="primary-navigation">
+                <li><a class="nav-link" href="#">Hem</a></li>
+                <li><a class="nav-link" href="#flex-heading">Flex</a></li>
+                <li><a class="nav-link" href="#grid-heading">Grid</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="intro">
+            <h1>Flexbox eller CSS Grid?</h1>
+            <p>Flexbox och CSS Grid är två metoder för att bygga upp layout i CSS. Här följer en enkel genomgång.</p>
+            <p>Mer läsning: <a class="inline-link" href="https://whitespace.se/blogg/ska-jag-anvanda-flexbox-eller-css-grid/" target="_blank">Läs mer här</a>.</p>
+        </section>
+
+        <section id="flex-heading">
+            <h2>Flexbox</h2>
+            <p>Flexbox är bra när du vill ordna element i en rad eller kolumn. Exempel: meny, knapprad eller kort.</p>
+            <ul>
+                <li>Bra för endimensionella layouter</li>
+                <li>Lätt att centrera innehåll</li>
+                <li>Färre rader med CSS för vanliga uppgifter</li>
+            </ul>
+        </section>
+
+        <section id="grid-heading">
+            <h2>CSS Grid</h2>
+            <p>Grid är gjord för tvådimensionella layouter — rader och kolumner. Använd om du behöver ett rutnät med kontroll.</p>
+            <ul>
+                <li>Mycket kontroll över placering</li>
+                <li>Bra för större sidlayouter</li>
+                <li>Lite mer kod och planering</li>
+            </ul>
+        </section>
+
+        <section id="conclusion">
+            <h2>Slutsats</h2>
+            <p>Använd Grid för den övergripande layouten och Flexbox för komponenter (t.ex. nav eller kortrader).</p>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>

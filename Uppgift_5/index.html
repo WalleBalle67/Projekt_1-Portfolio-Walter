@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Övning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="flex-layout">
+      <ul>
+        <li><a href="#" class="nav-link">Hem</a></li>
+        <li><a href="#" class="nav-link">Om</a></li>
+        <li><a href="#" class="nav-link">Tjänster</a></li>
+        <li><a href="#" class="nav-link">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Flexbox-övning</h1>
+      <p>Här provar vi flexbox. Nedan finns enkla uppgifter du kan göra.</p>
+      <img src="img/example.jpg" alt="Exempelbild" width="300">
+    </section>
+
+    <section class="exercises">
+      <h2>Övningar</h2>
+      <p>Gör dessa i din egen fil eller i denna sida:</p>
+      <ol>
+        <li>Gör en meny i header med nav, ul, li och använd <code>display: flex;</code>.</li>
+        <li>Centrera text och bild med <code>justify-content</code> och <code>align-items</code>.</li>
+        <li>Gör länkarna snygga genom att styla <code>.nav-link</code>.</li>
+        <li>Spela Flexbox Froggy: <a href="https://flexboxfroggy.com/#sv" target="_blank">flexboxfroggy.com</a></li>
+      </ol>
+
+      <h3>Exempel</h3>
+      <pre class="code-block"><code>.flex-layout {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+</code></pre>
+
+      <p>Fler resurser: <a href="https://www.w3schools.com/css/css3_flexbox.asp" target="_blank">W3Schools Flexbox</a></p>
+    </section>
+  </main>
+
+</body>
+</html>
